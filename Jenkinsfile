@@ -6,7 +6,7 @@ maven 'Maven_3'
 stages {
 stage('Checkout') {
 steps {
-git 'https://github.com/username/demoapp.git'
+git 'https://github.com/shamanthraj2812-ops/exp6.git'
 }
 }
 stage('Build') {
